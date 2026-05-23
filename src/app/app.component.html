@@ -1,0 +1,16 @@
+<h1>Gestion Etudiant</h1>
+
+<input type="text" [(ngModel)]="studentName">
+
+<br><br>
+
+<button (click)="toggleComponent()">
+  Afficher / Cacher Component
+</button>
+
+<hr>
+
+<app-student
+  *ngIf="showStudent"
+  [name]="studentName">
+</app-student>
